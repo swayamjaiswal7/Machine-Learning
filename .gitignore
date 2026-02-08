@@ -1,0 +1,20 @@
+# Ignore dataset files
+*.csv
+*.json
+*.xlsx
+*.xls
+*.xlsm
+*.parquet
+*.feather
+*.tsv
+*.txt
+*.zip
+*.rar
+*.7z
+*.pdf
+
+# Ignore dataset folders
+datasets/
+data/
+raw_data/
+processed_data/

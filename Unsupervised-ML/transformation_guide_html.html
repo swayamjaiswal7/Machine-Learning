@@ -1,0 +1,1099 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>7-Day Authentic Transformation Guide</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: white;
+            box-shadow: 0 0 30px rgba(0,0,0,0.1);
+            min-height: 100vh;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+            color: white;
+            padding: 3rem 2rem;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="grain" width="100" height="100" patternUnits="userSpaceOnUse"><circle cx="20" cy="20" r="1" fill="rgba(255,255,255,0.05)"/><circle cx="80" cy="40" r="1" fill="rgba(255,255,255,0.03)"/><circle cx="40" cy="80" r="1" fill="rgba(255,255,255,0.04)"/></pattern></defs><rect width="100" height="100" fill="url(%23grain)"/></svg>');
+            opacity: 0.5;
+        }
+
+        .header h1 {
+            font-size: 3rem;
+            font-weight: 900;
+            margin-bottom: 1rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        .header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            position: relative;
+            z-index: 1;
+        }
+
+        .content {
+            padding: 2rem;
+        }
+
+        .philosophy {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            color: white;
+            padding: 2rem;
+            border-radius: 15px;
+            margin-bottom: 3rem;
+            text-align: center;
+        }
+
+        .philosophy h2 {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        .philosophy p {
+            font-size: 1.1rem;
+            opacity: 0.95;
+        }
+
+        .day-section {
+            margin-bottom: 3rem;
+            border: 2px solid #e0e0e0;
+            border-radius: 15px;
+            overflow: hidden;
+            transition: all 0.3s ease;
+        }
+
+        .day-section:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+
+        .day-header {
+            background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+            color: white;
+            padding: 1.5rem 2rem;
+            font-weight: bold;
+            font-size: 1.5rem;
+            position: relative;
+        }
+
+        .day-content {
+            padding: 2rem;
+            background: #fafafa;
+        }
+
+        .protocol {
+            background: white;
+            border-left: 4px solid #4facfe;
+            padding: 1.5rem;
+            margin: 1rem 0;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+
+        .protocol h4 {
+            color: #2c3e50;
+            margin-bottom: 1rem;
+            font-size: 1.2rem;
+        }
+
+        .protocol ol, .protocol ul {
+            margin-left: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .protocol li {
+            margin-bottom: 0.5rem;
+        }
+
+        .video-resources, .book-progress {
+            background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);
+            color: white;
+            padding: 1.5rem;
+            border-radius: 10px;
+            margin: 1rem 0;
+        }
+
+        .video-resources h4, .book-progress h4 {
+            margin-bottom: 1rem;
+            font-size: 1.1rem;
+        }
+
+        .video-resources ul, .book-progress ul {
+            list-style: none;
+            margin-left: 0;
+        }
+
+        .video-resources li, .book-progress li {
+            background: rgba(255,255,255,0.2);
+            padding: 0.5rem 1rem;
+            margin: 0.5rem 0;
+            border-radius: 5px;
+            backdrop-filter: blur(10px);
+        }
+
+        .warning-section {
+            background: linear-gradient(135deg, #ff6b6b 0%, #feca57 100%);
+            color: white;
+            padding: 2rem;
+            border-radius: 15px;
+            margin: 3rem 0;
+        }
+
+        .warning-section h3 {
+            margin-bottom: 1rem;
+            font-size: 1.5rem;
+        }
+
+        .red-flag {
+            color: #ff4757;
+            font-weight: bold;
+        }
+
+        .green-flag {
+            color: #2ed573;
+            font-weight: bold;
+        }
+
+        .metrics-section {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            margin: 2rem 0;
+        }
+
+        .metrics-card {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 1.5rem;
+            border-radius: 10px;
+        }
+
+        .metrics-card h4 {
+            margin-bottom: 1rem;
+            font-size: 1.2rem;
+        }
+
+        .quote-section {
+            background: #2c3e50;
+            color: white;
+            padding: 2rem;
+            border-radius: 15px;
+            text-align: center;
+            margin: 3rem 0;
+            font-style: italic;
+            font-size: 1.1rem;
+        }
+
+        .nav-buttons {
+            position: fixed;
+            top: 50%;
+            right: 2rem;
+            transform: translateY(-50%);
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+            z-index: 1000;
+        }
+
+        .nav-btn {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+            color: white;
+            border: none;
+            cursor: pointer;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+        }
+
+        .nav-btn:hover {
+            transform: scale(1.1);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+        }
+
+        .progress-bar {
+            position: sticky;
+            top: 0;
+            background: white;
+            padding: 1rem 2rem;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            z-index: 999;
+        }
+
+        .progress {
+            width: 100%;
+            height: 8px;
+            background: #e0e0e0;
+            border-radius: 4px;
+            overflow: hidden;
+        }
+
+        .progress-fill {
+            height: 100%;
+            background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+            transition: width 0.3s ease;
+            width: 0%;
+        }
+
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 2rem;
+            }
+            
+            .content {
+                padding: 1rem;
+            }
+            
+            .metrics-section {
+                grid-template-columns: 1fr;
+            }
+            
+            .nav-buttons {
+                display: none;
+            }
+        }
+
+        .scroll-indicator {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.5rem;
+            cursor: pointer;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            animation: bounce 2s infinite;
+        }
+
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% {
+                transform: translateY(0);
+            }
+            40% {
+                transform: translateY(-10px);
+            }
+            60% {
+                transform: translateY(-5px);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="progress-bar">
+            <div class="progress">
+                <div class="progress-fill" id="progressFill"></div>
+            </div>
+
+            <div class="day-section">
+                <div class="day-header">
+                    Scientific Foundation & Evidence Base
+                </div>
+                <div class="day-content">
+                    <div class="protocol">
+                        <h4>Psychological Principles Applied</h4>
+                        <p><strong>1. Neuroplasticity Research</strong></p>
+                        <ul>
+                            <li>Dr. Norman Doidge's work on brain change</li>
+                            <li>Dr. Carol Dweck's growth mindset research</li>
+                            <li>Dr. Anders Ericsson's deliberate practice studies</li>
+                        </ul>
+                        
+                        <p><strong>2. Behavioral Psychology</strong></p>
+                        <ul>
+                            <li>B.F. Skinner's operant conditioning</li>
+                            <li>Albert Bandura's social learning theory</li>
+                            <li>Daniel Kahneman's prospect theory</li>
+                        </ul>
+                        
+                        <p><strong>3. Social Psychology</strong></p>
+                        <ul>
+                            <li>Robert Cialdini's influence principles</li>
+                            <li>Amy Cuddy's power posing research</li>
+                            <li>Brené Brown's vulnerability studies</li>
+                        </ul>
+                    </div>
+
+                    <div class="book-progress">
+                        <h4>Recommended Scientific Reading:</h4>
+                        <ul>
+                            <li>"The Willpower Instinct" by Kelly McGonigal</li>
+                            <li>"Mindset: The New Psychology of Success" by Carol Dweck</li>
+                            <li>"Flow: The Psychology of Optimal Experience" by Mihaly Csikszentmihalyi</li>
+                            <li>"Atomic Habits" by James Clear</li>
+                            <li>"The Power of Now" by Eckhart Tolle</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="day-section">
+                <div class="day-header">
+                    Long-term Success Indicators
+                </div>
+                <div class="day-content">
+                    <div class="metrics-section">
+                        <div class="metrics-card">
+                            <h4>3-Month Markers</h4>
+                            <ul>
+                                <li>Increased income or professional advancement</li>
+                                <li>Improved relationship quality (even if fewer relationships)</li>
+                                <li>Greater emotional stability</li>
+                                <li>Clearer personal vision and direction</li>
+                            </ul>
+                        </div>
+                        <div class="metrics-card">
+                            <h4>6-Month Markers</h4>
+                            <ul>
+                                <li>Mastery of at least one new skill</li>
+                                <li>Leadership opportunities or recognition</li>
+                                <li>Measurable progress toward major goals</li>
+                                <li>Sustainable lifestyle changes</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="philosophy">
+                <h2>Final Integration Protocol</h2>
+                <h3>The Paradox of True Confidence</h3>
+                <p>The ultimate goal isn't to stop caring about others or become manipulative. It's to become so secure in your own value that you naturally:</p>
+                <ul style="list-style: none; padding-left: 0; text-align: left; max-width: 600px; margin: 1rem auto;">
+                    <li>• Set healthy boundaries without aggression</li>
+                    <li>• Pursue your goals without needing constant validation</li>
+                    <li>• Maintain relationships that serve mutual growth</li>
+                    <li>• Let go of relationships that drain your energy</li>
+                </ul>
+                
+                <h3>Sustainable Transformation</h3>
+                <p>Real change happens through:</p>
+                <ol style="text-align: left; max-width: 600px; margin: 1rem auto;">
+                    <li><strong>Consistent daily practices</strong> rather than dramatic gestures</li>
+                    <li><strong>Systems and environment design</strong> rather than willpower alone</li>
+                    <li><strong>Gradual capacity building</strong> rather than forcing change</li>
+                    <li><strong>Value-based decision making</strong> rather than reactive choices</li>
+                </ol>
+                
+                <p style="margin-top: 2rem;"><strong>Remember:</strong> The strongest people are those who lift others up while maintaining their own standards. True power is having the ability to help or harm, but choosing to build rather than destroy.</p>
+            </div>
+
+            <div class="quote-section">
+                <p>"The best revenge is not to be like your enemy." - Marcus Aurelius</p>
+                <br>
+                <p>"He who conquers others is strong; He who conquers himself is mighty." - Lao Tzu</p>
+            </div>
+
+            <div class="day-section">
+                <div class="day-header">
+                    Emergency Protocols & Crisis Management
+                </div>
+                <div class="day-content">
+                    <div class="protocol">
+                        <h4>When You Feel Like Giving Up</h4>
+                        <ol>
+                            <li><strong>The 5-Minute Rule:</strong> Commit to just 5 minutes of the habit</li>
+                            <li><strong>Identity Reinforcement:</strong> Ask "What would the person I want to become do?"</li>
+                            <li><strong>Progress Review:</strong> Look at how far you've come, not how far you have to go</li>
+                            <li><strong>Support System Activation:</strong> Reach out to your accountability partner</li>
+                        </ol>
+                    </div>
+
+                    <div class="protocol">
+                        <h4>Dealing with Social Pressure</h4>
+                        <ul>
+                            <li><strong>Prepare Standard Responses:</strong> Have ready answers for common social pressures</li>
+                            <li><strong>The Broken Record Technique:</strong> Calmly repeat your boundary</li>
+                            <li><strong>Strategic Withdrawal:</strong> Know when to remove yourself from toxic situations</li>
+                            <li><strong>Value Anchoring:</strong> Remember your core values when pressured to compromise</li>
+                        </ul>
+                    </div>
+
+                    <div class="protocol">
+                        <h4>Handling Setbacks and Failures</h4>
+                        <ol>
+                            <li><strong>Immediate Response:</strong> Take 3 deep breaths, avoid emotional decisions</li>
+                            <li><strong>Analysis Phase:</strong> What can I learn from this? What would I do differently?</li>
+                            <li><strong>Adjustment Phase:</strong> Modify approach based on new information</li>
+                            <li><strong>Recommitment Phase:</strong> Reaffirm your vision and take the next small step</li>
+                        </ol>
+                    </div>
+                </div>
+            </div>
+
+            <div class="day-section">
+                <div class="day-header">
+                    Advanced Techniques & Power Moves
+                </div>
+                <div class="day-content">
+                    <div class="protocol">
+                        <h4>The Strategic Mindset</h4>
+                        <ul>
+                            <li><strong>Think in Systems:</strong> How does each action affect the whole?</li>
+                            <li><strong>Play Long-term Games:</strong> What serves my 10-year vision?</li>
+                            <li><strong>Control the Frame:</strong> Define the context of interactions</li>
+                            <li><strong>Manage Information:</strong> What to share, when, and with whom</li>
+                        </ul>
+                    </div>
+
+                    <div class="protocol">
+                        <h4>Social Dynamics Mastery</h4>
+                        <ol>
+                            <li><strong>The Velvet Hammer:</strong> Firm boundaries delivered with grace</li>
+                            <li><strong>Strategic Silence:</strong> The power of well-timed pauses</li>
+                            <li><strong>Emotional Labor Economics:</strong> Where to invest and where to withdraw</li>
+                            <li><strong>Status Calibration:</strong> Reading and adjusting to social hierarchies</li>
+                        </ol>
+                    </div>
+
+                    <div class="protocol">
+                        <h4>Mental Models for Decision Making</h4>
+                        <ul>
+                            <li><strong>Inversion:</strong> What could go wrong? Plan for it.</li>
+                            <li><strong>Second-Order Thinking:</strong> What are the consequences of consequences?</li>
+                            <li><strong>Opportunity Cost:</strong> What am I giving up by choosing this?</li>
+                            <li><strong>Circle of Competence:</strong> Where can I have the highest impact?</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="warning-section" style="background: linear-gradient(135deg, #2c3e50 0%, #3498db 100%);">
+                <h3>The Dark Side of Transformation</h3>
+                <p><strong>Potential Pitfalls to Watch For:</strong></p>
+                <ul>
+                    <li><strong>Becoming Cynical:</strong> Don't let strategic thinking turn into pessimism about human nature</li>
+                    <li><strong>Isolation Through "Superiority":</strong> Growth should connect you with quality people, not isolate you</li>
+                    <li><strong>Losing Empathy:</strong> Strength without compassion is just cruelty</li>
+                    <li><strong>All Work, No Joy:</strong> Don't sacrifice all spontaneity for optimization</li>
+                </ul>
+                
+                <p><strong>Balance Indicators:</strong> You're on the right track if you're becoming more confident but also more kind, more strategic but also more authentic, more selective but also more generous with those who matter.</p>
+            </div>
+
+            <div class="day-section">
+                <div class="day-header">
+                    Maintenance Phase: Beyond Week 1
+                </div>
+                <div class="day-content">
+                    <div class="protocol">
+                        <h4>Weekly Review Protocol</h4>
+                        <ol>
+                            <li><strong>Wins Analysis:</strong> What worked well this week?</li>
+                            <li><strong>Failure Analysis:</strong> What didn't work and why?</li>
+                            <li><strong>Adjustment Planning:</strong> What will I do differently next week?</li>
+                            <li><strong>Vision Alignment:</strong> Am I moving toward my 10-year vision?</li>
+                        </ol>
+                    </div>
+
+                    <div class="protocol">
+                        <h4>Monthly Deep Dive</h4>
+                        <ul>
+                            <li><strong>Relationship Audit:</strong> Who adds value? Who drains energy?</li>
+                            <li><strong>Skill Assessment:</strong> What capabilities am I building?</li>
+                            <li><strong>Financial Review:</strong> Is my earning potential increasing?</li>
+                            <li><strong>Health Metrics:</strong> Physical and mental fitness levels</li>
+                        </ul>
+                    </div>
+
+                    <div class="protocol">
+                        <h4>Quarterly Recalibration</h4>
+                        <ol>
+                            <li><strong>Major Goal Assessment:</strong> Are these still the right targets?</li>
+                            <li><strong>Value System Check:</strong> Have my priorities evolved?</li>
+                            <li><strong>Social Circle Evolution:</strong> Am I surrounded by growth-oriented people?</li>
+                            <li><strong>Identity Integration:</strong> Is my new identity becoming natural?</li>
+                        </ol>
+                    </div>
+                </div>
+            </div>
+
+            <div class="philosophy" style="background: linear-gradient(135deg, #000000 0%, #434343 100%);">
+                <h2>The Ultimate Test</h2>
+                <p>You'll know this transformation is working when:</p>
+                <ul style="list-style: none; padding-left: 0; text-align: left; max-width: 700px; margin: 1rem auto;">
+                    <li>• Others seek your advice and respect your opinions</li>
+                    <li>• You can be alone without feeling lonely</li>
+                    <li>• Rejection doesn't devastate you (though it may still sting briefly)</li>
+                    <li>• You make decisions based on your values, not others' expectations</li>
+                    <li>• You can change your mind when presented with better information</li>
+                    <li>• You help others without expecting anything in return</li>
+                    <li>• You're comfortable with uncertainty and embrace challenges</li>
+                    <li>• Your confidence comes from competence, not comparison</li>
+                </ul>
+                
+                <p style="margin-top: 2rem; font-size: 1.3rem;"><strong>Remember: Genuine strength attracts; manipulation repels. Choose your path wisely.</strong></p>
+            </div>
+        </div>
+
+        <div class="scroll-indicator" onclick="scrollToTop()">
+            ↑
+        </div>
+    </div>
+
+    <script>
+        // Progress bar functionality
+        function updateProgressBar() {
+            const scrollTop = window.pageYOffset;
+            const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+            const progress = (scrollTop / docHeight) * 100;
+            document.getElementById('progressFill').style.width = progress + '%';
+        }
+
+        // Smooth scroll to day sections
+        function scrollToDay(dayNum) {
+            const element = document.getElementById('day' + dayNum);
+            if (element) {
+                element.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
+        }
+
+        // Scroll to top
+        function scrollToTop() {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // Event listeners
+        window.addEventListener('scroll', updateProgressBar);
+        
+        // Initialize progress bar
+        updateProgressBar();
+
+        // Add some interactivity to the day sections
+        document.querySelectorAll('.day-section').forEach(section => {
+            section.addEventListener('mouseenter', function() {
+                this.style.borderColor = '#4facfe';
+            });
+            
+            section.addEventListener('mouseleave', function() {
+                this.style.borderColor = '#e0e0e0';
+            });
+        });
+
+        // Add click tracking for protocols (optional enhancement)
+        document.querySelectorAll('.protocol').forEach(protocol => {
+            protocol.addEventListener('click', function() {
+                this.style.backgroundColor = this.style.backgroundColor === 'rgb(240, 248, 255)' ? 'white' : '#f0f8ff';
+            });
+        });
+
+        // Keyboard navigation
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'ArrowUp' && e.ctrlKey) {
+                e.preventDefault();
+                scrollToTop();
+            }
+            
+            if (e.key >= '1' && e.key <= '7' && e.ctrlKey) {
+                e.preventDefault();
+                scrollToDay(parseInt(e.key));
+            }
+        });
+
+        // Print optimization
+        window.addEventListener('beforeprint', function() {
+            document.querySelector('.nav-buttons').style.display = 'none';
+            document.querySelector('.scroll-indicator').style.display = 'none';
+        });
+
+        window.addEventListener('afterprint', function() {
+            document.querySelector('.nav-buttons').style.display = 'flex';
+            document.querySelector('.scroll-indicator').style.display = 'flex';
+        });
+    </script>
+</body>
+</html>
+
+        <div class="header">
+            <h1>7-Day Authentic Transformation Guide</h1>
+            <p>From Insecurity to Genuine Strength</p>
+            <p><em>A science-based approach to developing real confidence, strategic thinking, and mental resilience</em></p>
+        </div>
+
+        <div class="nav-buttons">
+            <button class="nav-btn" onclick="scrollToDay(1)">1</button>
+            <button class="nav-btn" onclick="scrollToDay(2)">2</button>
+            <button class="nav-btn" onclick="scrollToDay(3)">3</button>
+            <button class="nav-btn" onclick="scrollToDay(4)">4</button>
+            <button class="nav-btn" onclick="scrollToDay(5)">5</button>
+            <button class="nav-btn" onclick="scrollToDay(6)">6</button>
+            <button class="nav-btn" onclick="scrollToDay(7)">7</button>
+        </div>
+
+        <div class="content">
+            <div class="philosophy">
+                <h2>Core Philosophy</h2>
+                <p><strong>True power comes from authenticity, not manipulation.</strong> This guide focuses on building genuine strength, strategic thinking, and unshakeable confidence through proven psychological principles.</p>
+                <br>
+                <p><strong>The Paradox of Caring Less:</strong> When you become genuinely valuable and secure in yourself, you naturally care less about external validation - but this happens as a byproduct of growth, not as a forced mindset.</p>
+            </div>
+
+            <div class="day-section" id="day1">
+                <div class="day-header">
+                    Day 1: Foundation & Mental Architecture
+                </div>
+                <div class="day-content">
+                    <div class="protocol">
+                        <h4>Morning Protocol (6:00-8:00 AM)</h4>
+                        <p><strong>Mental Preparation Ritual</strong></p>
+                        <ol>
+                            <li><strong>Stoic Reflection</strong> (15 minutes)
+                                <ul>
+                                    <li>Read: Marcus Aurelius, <em>Meditations</em> - Book 2, Sections 1-5</li>
+                                    <li>Journal prompt: "What can I control today? What is outside my control?"</li>
+                                </ul>
+                            </li>
+                            <li><strong>Identity Reframing</strong> (10 minutes)
+                                <ul>
+                                    <li>Write down 3 qualities of your "old self" you want to leave behind</li>
+                                    <li>Define 3 qualities of your "future self" you want to embody</li>
+                                    <li>Create a personal mantra: "I am becoming..."</li>
+                                </ul>
+                            </li>
+                        </ol>
+                    </div>
+
+                    <div class="video-resources">
+                        <h4>Video Resources:</h4>
+                        <ul>
+                            <li>"The Psychology of Confidence" - Jordan Peterson</li>
+                            <li>"Stoicism for Modern Life" - The Daily Stoic</li>
+                        </ul>
+                    </div>
+
+                    <div class="book-progress">
+                        <h4>Book Assignment:</h4>
+                        <ul>
+                            <li>Start reading: <em>48 Laws of Power</em> by Robert Greene (Laws 1-8)</li>
+                            <li>Scientific backing: <em>Thinking, Fast and Slow</em> by Daniel Kahneman (Chapter 1)</li>
+                        </ul>
+                    </div>
+
+                    <div class="protocol">
+                        <h4>Evening Protocol</h4>
+                        <p><strong>Digital Detox Setup</strong></p>
+                        <ul>
+                            <li>Delete social media apps from phone</li>
+                            <li>Install app blockers for time-wasting websites</li>
+                            <li>Create a "distraction log" to track urges</li>
+                        </ul>
+                        <p><strong>Habit Replacement:</strong></p>
+                        <ul>
+                            <li>Replace: Mindless scrolling → Reading strategic thinking materials</li>
+                            <li>Replace: Seeking validation → Self-reflection and planning</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="day-section" id="day2">
+                <div class="day-header">
+                    Day 2: Cognitive Restructuring & Strategic Thinking
+                </div>
+                <div class="day-content">
+                    <div class="protocol">
+                        <h4>Morning: Reframe Your Mental Models</h4>
+                        <p><strong>Cognitive Behavioral Techniques</strong></p>
+                        <ol>
+                            <li><strong>Thought Record Exercise</strong> (20 minutes)
+                                <ul>
+                                    <li>Identify limiting beliefs about yourself</li>
+                                    <li>Challenge each belief with evidence</li>
+                                    <li>Create empowering alternative thoughts</li>
+                                </ul>
+                            </li>
+                            <li><strong>Strategic Perspective Training</strong>
+                                <ul>
+                                    <li>Study one historical strategic thinker (Sun Tzu, Bismarck, or Talleyrand)</li>
+                                    <li>Extract 3 principles you can apply to your current situation</li>
+                                </ul>
+                            </li>
+                        </ol>
+                    </div>
+
+                    <div class="video-resources">
+                        <h4>Video Resources:</h4>
+                        <ul>
+                            <li>"Cognitive Biases and Decision Making" - Veritasium</li>
+                            <li>"The Art of Strategic Thinking" - TED Talks</li>
+                        </ul>
+                    </div>
+
+                    <div class="book-progress">
+                        <h4>Book Progress:</h4>
+                        <ul>
+                            <li><em>48 Laws of Power</em> (Laws 9-16)</li>
+                            <li>Begin: <em>The Art of War</em> by Sun Tzu (Chapters 1-3)</li>
+                        </ul>
+                    </div>
+
+                    <div class="protocol">
+                        <h4>Evening: Discipline Architecture</h4>
+                        <p><strong>Create Systems, Not Goals</strong></p>
+                        <ol>
+                            <li>Design your ideal daily routine (hour by hour)</li>
+                            <li>Identify the smallest possible version of each habit</li>
+                            <li>Stack new habits onto existing ones</li>
+                        </ol>
+                        <p><strong>Accountability Structure</strong></p>
+                        <ul>
+                            <li>Choose one person to report daily progress to</li>
+                            <li>Set up external commitment devices (financial stakes)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="day-section" id="day3">
+                <div class="day-header">
+                    Day 3: Emotional Regulation & Dark Psychology Defense
+                </div>
+                <div class="day-content">
+                    <div class="protocol">
+                        <h4>Morning: Emotional Intelligence Training</h4>
+                        <p><strong>Emotional Regulation Protocol</strong></p>
+                        <ol>
+                            <li><strong>RAIN Technique</strong> (20 minutes daily)
+                                <ul>
+                                    <li><strong>Recognize</strong> what you're feeling</li>
+                                    <li><strong>Allow</strong> the emotion without judgment</li>
+                                    <li><strong>Investigate</strong> with kindness</li>
+                                    <li><strong>Non-attachment</strong> - let it pass</li>
+                                </ul>
+                            </li>
+                            <li><strong>Power Breathing</strong> (10 minutes)
+                                <ul>
+                                    <li>4-7-8 breathing technique</li>
+                                    <li>Box breathing for stress situations</li>
+                                </ul>
+                            </li>
+                        </ol>
+                    </div>
+
+                    <div class="video-resources">
+                        <h4>Video Resources:</h4>
+                        <ul>
+                            <li>"Emotional Intelligence" - Daniel Goleman</li>
+                            <li>"The Psychology of Influence" - Robert Cialdini</li>
+                        </ul>
+                    </div>
+
+                    <div class="book-progress">
+                        <h4>Book Progress:</h4>
+                        <ul>
+                            <li><em>48 Laws of Power</em> (Laws 17-24)</li>
+                            <li>Begin: <em>Emotional Intelligence</em> by Daniel Goleman (Part 1)</li>
+                        </ul>
+                    </div>
+
+                    <div class="protocol">
+                        <h4>Dark Psychology Defense (Not Offense)</h4>
+                        <ul>
+                            <li>Study manipulation tactics to recognize and defend against them</li>
+                            <li>Read: <em>Influence</em> by Robert Cialdini</li>
+                            <li>Practice: Identify when others try to use these tactics on you</li>
+                        </ul>
+                    </div>
+
+                    <div class="protocol">
+                        <h4>Evening: Social Dynamics Recalibration</h4>
+                        <p><strong>Boundary Setting Practice</strong></p>
+                        <ol>
+                            <li>Identify 3 people who drain your energy</li>
+                            <li>Practice saying "no" to low-value requests</li>
+                            <li>Plan conversations where you'll set clearer boundaries</li>
+                        </ol>
+                    </div>
+                </div>
+            </div>
+
+            <div class="day-section" id="day4">
+                <div class="day-header">
+                    Day 4: Physical & Mental Optimization
+                </div>
+                <div class="day-content">
+                    <div class="protocol">
+                        <h4>Morning: Biohacking Basics</h4>
+                        <p><strong>Physical Foundation</strong></p>
+                        <ol>
+                            <li><strong>Morning Movement</strong> (30 minutes)
+                                <ul>
+                                    <li>High-intensity interval training</li>
+                                    <li>Cold shower finish</li>
+                                    <li>Posture correction exercises</li>
+                                </ul>
+                            </li>
+                            <li><strong>Cognitive Enhancement</strong>
+                                <ul>
+                                    <li>Eliminate brain fog foods</li>
+                                    <li>Optimize sleep environment</li>
+                                    <li>Practice focused attention training</li>
+                                </ul>
+                            </li>
+                        </ol>
+                    </div>
+
+                    <div class="video-resources">
+                        <h4>Video Resources:</h4>
+                        <ul>
+                            <li>"The Science of Peak Performance" - Andrew Huberman</li>
+                            <li>"Neuroplasticity and Habit Formation" - Dr. Joe Dispenza</li>
+                        </ul>
+                    </div>
+
+                    <div class="book-progress">
+                        <h4>Book Progress:</h4>
+                        <ul>
+                            <li><em>48 Laws of Power</em> (Laws 25-32)</li>
+                            <li>Begin: <em>Peak Performance</em> by Brad Stulberg (Chapters 1-3)</li>
+                        </ul>
+                    </div>
+
+                    <div class="protocol">
+                        <h4>Evening: Value System Architecture</h4>
+                        <p><strong>Define Your Hierarchy of Values</strong></p>
+                        <ol>
+                            <li>List your top 10 values in order of importance</li>
+                            <li>Identify conflicts between your current behavior and values</li>
+                            <li>Design decision rules based on your values</li>
+                        </ol>
+                    </div>
+                </div>
+            </div>
+
+            <div class="day-section" id="day5">
+                <div class="day-header">
+                    Day 5: Strategic Communication & Social Recalibration
+                </div>
+                <div class="day-content">
+                    <div class="protocol">
+                        <h4>Morning: Communication Mastery</h4>
+                        <p><strong>Verbal and Non-Verbal Training</strong></p>
+                        <ol>
+                            <li><strong>Voice Training</strong> (20 minutes)
+                                <ul>
+                                    <li>Lower pitch exercises</li>
+                                    <li>Pace and pause control</li>
+                                    <li>Tonality variation practice</li>
+                                </ul>
+                            </li>
+                            <li><strong>Body Language Optimization</strong>
+                                <ul>
+                                    <li>Power posture practice</li>
+                                    <li>Eye contact training</li>
+                                    <li>Spatial awareness exercises</li>
+                                </ul>
+                            </li>
+                        </ol>
+                    </div>
+
+                    <div class="video-resources">
+                        <h4>Video Resources:</h4>
+                        <ul>
+                            <li>"The Science of Charisma" - Charisma on Command</li>
+                            <li>"Negotiation Psychology" - Chris Voss</li>
+                        </ul>
+                    </div>
+
+                    <div class="book-progress">
+                        <h4>Book Progress:</h4>
+                        <ul>
+                            <li><em>48 Laws of Power</em> (Laws 33-40)</li>
+                            <li>Begin: <em>How to Win Friends and Influence People</em> by Dale Carnegie</li>
+                        </ul>
+                    </div>
+
+                    <div class="protocol">
+                        <h4>Evening: Relationship Audit</h4>
+                        <p><strong>Strategic Social Circle Design</strong></p>
+                        <ol>
+                            <li>Categorize relationships: Energy givers vs. drainers</li>
+                            <li>Identify high-value connections to cultivate</li>
+                            <li>Plan to reduce time with low-value interactions</li>
+                        </ol>
+                    </div>
+                </div>
+            </div>
+
+            <div class="day-section" id="day6">
+                <div class="day-header">
+                    Day 6: Advanced Psychology & Mental Fortitude
+                </div>
+                <div class="day-content">
+                    <div class="protocol">
+                        <h4>Morning: Psychological Resilience</h4>
+                        <p><strong>Mental Toughness Training</strong></p>
+                        <ol>
+                            <li><strong>Stress Inoculation</strong> (30 minutes)
+                                <ul>
+                                    <li>Cold exposure practice</li>
+                                    <li>Difficult conversation role-play</li>
+                                    <li>Failure visualization and recovery planning</li>
+                                </ul>
+                            </li>
+                            <li><strong>Mindfulness Without Attachment</strong>
+                                <ul>
+                                    <li>Observe thoughts without identifying with them</li>
+                                    <li>Practice emotional detachment from outcomes</li>
+                                </ul>
+                            </li>
+                        </ol>
+                    </div>
+
+                    <div class="video-resources">
+                        <h4>Video Resources:</h4>
+                        <ul>
+                            <li>"Antifragility and Resilience" - Nassim Taleb</li>
+                            <li>"Psychological Immune System" - Daniel Gilbert</li>
+                        </ul>
+                    </div>
+
+                    <div class="book-progress">
+                        <h4>Book Progress:</h4>
+                        <ul>
+                            <li><em>48 Laws of Power</em> (Laws 41-48)</li>
+                            <li>Begin: <em>Antifragile</em> by Nassim Taleb (Part 1)</li>
+                        </ul>
+                    </div>
+
+                    <div class="protocol">
+                        <h4>Evening: Legacy and Vision Work</h4>
+                        <p><strong>10-Year Vision Creation</strong></p>
+                        <ol>
+                            <li>Design your ideal future self in detail</li>
+                            <li>Work backwards to identify key milestones</li>
+                            <li>Create accountability systems for long-term goals</li>
+                        </ol>
+                    </div>
+                </div>
+            </div>
+
+            <div class="day-section" id="day7">
+                <div class="day-header">
+                    Day 7: Integration & Future Systems
+                </div>
+                <div class="day-content">
+                    <div class="protocol">
+                        <h4>Morning: Mastery Mindset</h4>
+                        <p><strong>Skills Integration Practice</strong></p>
+                        <ol>
+                            <li><strong>Public Speaking Challenge</strong>
+                                <ul>
+                                    <li>Record yourself giving a 5-minute speech</li>
+                                    <li>Practice difficult conversations with confidence</li>
+                                    <li>Engage in strategic debates</li>
+                                </ul>
+                            </li>
+                            <li><strong>Decision Making Under Pressure</strong>
+                                <ul>
+                                    <li>Time-limited complex problem solving</li>
+                                    <li>Resource allocation exercises</li>
+                                    <li>Priority matrix creation</li>
+                                </ul>
+                            </li>
+                        </ol>
+                    </div>
+
+                    <div class="video-resources">
+                        <h4>Video Resources:</h4>
+                        <ul>
+                            <li>"Mastery and Deliberate Practice" - Cal Newport</li>
+                            <li>"Systems vs Goals" - James Clear</li>
+                        </ul>
+                    </div>
+
+                    <div class="book-progress">
+                        <h4>Book Progress:</h4>
+                        <ul>
+                            <li>Complete <em>48 Laws of Power</em></li>
+                            <li>Begin: <em>Deep Work</em> by Cal Newport</li>
+                        </ul>
+                    </div>
+
+                    <div class="protocol">
+                        <h4>Evening: System Implementation</h4>
+                        <p><strong>Create Your Personal Operating System</strong></p>
+                        <ol>
+                            <li>Daily routines and protocols</li>
+                            <li>Weekly review and planning sessions</li>
+                            <li>Monthly goal reassessment</li>
+                            <li>Quarterly vision alignment</li>
+                        </ol>
+                    </div>
+                </div>
+            </div>
+
+            <div class="warning-section">
+                <h3>Warning Signs & Ethical Boundaries</h3>
+                <p><strong>Red Flags to Avoid:</strong></p>
+                <ul>
+                    <li><span class="red-flag">❌</span> Deception and exploitation → <span class="green-flag">✅</span> Honest persuasion and mutual benefit</li>
+                    <li><span class="red-flag">❌</span> Taking advantage of others' weaknesses → <span class="green-flag">✅</span> Building genuine value and relationships</li>
+                    <li><span class="red-flag">❌</span> Believing you're superior to others → <span class="green-flag">✅</span> Believing in your own capabilities</li>
+                    <li><span class="red-flag">❌</span> Lack of empathy or concern for others → <span class="green-flag">✅</span> Healthy boundaries and self-respect</li>
+                </ul>
+
+                <p><strong>Maintaining Humanity:</strong><br>
+                Remember: True strength includes the capacity for genuine care for others' wellbeing, ethical decision-making under pressure, vulnerability when appropriate, and collaborative rather than purely competitive mindsets.</p>
+            </div>
+
+            <div class="metrics-section">
+                <div class="metrics-card">
+                    <h4>Week 1 Measurements</h4>
+                    <p><strong>Quantitative Metrics:</strong></p>
+                    <ul>
+                        <li>Hours of focused work daily</li>
+                        <li>Number of books/chapters read</li>
+                        <li>Minutes of physical exercise</li>
+                        <li>Quality of sleep (1-10 scale)</li>
+                    </ul>
+                </div>
+                <div class="metrics-card">
+                    <h4>Qualitative Assessments</h4>
+                    <ul>
+                        <li>Confidence level in social situations (1-10)</li>
+                        <li>Emotional regulation under stress (1-10)</li>
+                        <li>Clarity of personal goals (1-10)</li>
+                        <li>Sense of personal agency (1-10)</li>
+                    </ul>
+                </div>
+            </div>
